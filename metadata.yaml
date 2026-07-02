@@ -1,0 +1,10 @@
+name: astrbot_plugin_good_morning
+display_name: 早安晚安记录
+desc: 带随机表情包的群早安晚安作息记录，移植自 azmiao/good_morning。
+short_desc: 早安晚安作息记录 + 随机表情包
+help: 发送“早安晚安帮助”查看命令。
+version: 1.0.1
+author: azmiao, adapted by Codex
+repo: https://github.com/Mitsukikis/astrbot_plugin_good_morning
+support_platforms:
+  - aiocqhttp

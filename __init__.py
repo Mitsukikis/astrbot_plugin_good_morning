@@ -1,0 +1,1 @@
+"""AstrBot good morning plugin."""

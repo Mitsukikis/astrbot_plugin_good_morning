@@ -1,0 +1,7 @@
+{
+  "send_image": {
+    "description": "是否在早安/晚安回复前发送随机表情包。",
+    "type": "bool",
+    "default": true
+  }
+}
